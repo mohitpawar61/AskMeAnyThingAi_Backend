@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class AskMeAnyThingAiApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(AskMeAnyThingAiApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(AskMeAnyThingAiApplication.class, args);
+    }
 
 }
